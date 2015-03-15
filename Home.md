@@ -9,4 +9,12 @@ I provided it with 4 different algorithms that should fit the "cooling-needs" of
 The dynamic of the different algorithms is well showed in the following graph.
 ![Keep-Cool Algorithms](https://raw.githubusercontent.com/marcolinuz/keep-cool/master/Algorithms.png)
 
+As you can see:
+* the **Linear** algorithm, also referred as "easy", constantly increments the speed of the fans between the minimum and maximum temperatures (that usually are 60 -> 92ºC)
+* the **logarithmic** algorithm, also referred as "conservative", quickly increases the fan speed as soon as the temperature goes up. It's also known as the "noisy" approach because it tends to keep the MAC cooler but at the expense of keeping fans running fast for most of the time.
+* the **quadratic** algorithm, also referred as "silent", tends to keep low the noise because the fan(s) speed is incremented slowly for lower temperatures, but it rises quickly when the computers turns hot. This is the approach that is closer to the normal behaviour of your mac.
+* the **cubic** algorithm, also referred as "balanced", is a mixture of the logarithmic and quadratic approaches. The speed of the fan(s) increases quickly for lower temperatures, then increases slowly for mid-range temperatures and finally returns to increase quickly for high temperatures.
+
+I hope you will find it useful as I did. :)
+
 NOTE: Keep-Cool only modifies the "Fan Min Speed" parameter, for this reason it will never cause system overheating, because the SMC still has full control over the fans.
