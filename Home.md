@@ -10,9 +10,9 @@ The dynamic of the different algorithms is well showed in the following graph.
 ![Keep-Cool Algorithms](https://raw.githubusercontent.com/marcolinuz/keep-cool/master/Algorithms.png)
 
 As you can see:
-* the **linear** algorithm, also referred as "**E**asy", constantly increments the speed of the fans between the minimum and maximum temperatures (that usually are 60 -> 92ºC)
+* the **linear** algorithm, also referred as "**S**imple", constantly increments the speed of the fans between the minimum and maximum temperatures (that usually are 60 -> 92ºC)
 * the **logarithmic** algorithm, also referred as "**C**onservative", quickly increases the fan speed as soon as the temperature goes up. It's also known as "the noisy approach", because it tends to keep the MAC cooler but at the expense of keeping fans running fast for most of the time.
-* the **quadratic** algorithm, also referred as "**S**ilent", tends to keep low the noise because the fan(s) speed is incremented slowly for lower temperatures, but it rises quickly when the computers turns hot. This is the approach that is closer to the normal behaviour of your mac, and for this reason it is also the default algorithm that keep-cool uses.
+* the **quadratic** algorithm, also referred as "**Q**iet", tends to keep low the noise because the fan(s) speed is incremented slowly for lower temperatures, but it rises quickly when the computers turns hot. This is the approach that is closer to the normal behaviour of your mac, and for this reason it is also the default algorithm that keep-cool uses.
 * the **cubic** algorithm, also referred as "**B**alanced", is a mixture of the logarithmic and quadratic approaches. The speed of the fan(s) increases quickly for lower temperatures, then increases slowly for mid-range temperatures and finally reprises to increase quickly for high temperatures.
 
 I hope you will find it useful as I did. :)
