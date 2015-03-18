@@ -10,8 +10,7 @@ You can download Keep-Cool for Mac from this link:
 [Keep-Cool Latest Version](https://github.com/marcolinuz/keep-cool/archive/master.zip)
 
 ## Usage and Install
-In order to see how to use and install the service, take a look at this video:   
-[Video Tutorial](http://youtu.be/jitmOewsVIw)
+In order to see how to use and install the service, take a look at this [Video Tutorial](http://youtu.be/jitmOewsVIw)
 
 ## Specs
 I provided it with 4 different algorithms that should fit the "cooling-needs" of everyone.
