@@ -6,11 +6,11 @@ It runs in background as system service and dynamically changes the speed of you
 This tool can be fully configured from command line and can also run in simulation mode from the terminal.
 
 ## Download
-You can download Keep-Cool for Mac from this link:
+You can download Keep-Cool for Mac from this link:   
 [Keep-Cool Latest Version](https://github.com/marcolinuz/keep-cool/archive/master.zip)
 
 ## Usage and Install
-In order to see how to use and install the service, take a look at this video:
+In order to see how to use and install the service, take a look at this video:   
 [Keep-Cool User Tutorial](http://youtu.be/jitmOewsVIw)
 
 ## Specs
