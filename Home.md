@@ -1,6 +1,6 @@
 # Welcome to the keep-cool wiki!
 
-This project is a simple daemon (aka service) for Apple Mac Computers developed in C Language starting from the source code of the famous [smcFanControl](https://github.com/hholtmann/smcFanControl) command line tool.
+This project is a simple daemon (aka service) for Apple Mac Computers developed in C Language starting from the source code of the famous [smcFanControl](https://github.com/hholtmann/smcFanControl) command line tool.   
 It runs in background as system service and dynamically changes the speed of you Mac's fan(s) in order to keep it cooler.
 
 This tool can be fully configured from command line and can also run in simulation mode from the terminal.
