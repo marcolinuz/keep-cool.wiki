@@ -21,4 +21,5 @@ As you can see:
 
 I hope you will find it useful as I did. :)
 
-NOTE: Keep-Cool only modifies the "Fan Min Speed" parameter, for this reason it will never cause system overheating, because the SMC still has full control over the fans.
+##Important
+Keep-Cool only modifies the "Fan Min Speed" parameter, for this reason it will never cause system overheating, because the SMC still has full control over the fans.
