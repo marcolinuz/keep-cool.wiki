@@ -13,7 +13,7 @@ You can download Keep-Cool for Mac from this link:
 In order to see how to use and install the service, take a look at this [Video Tutorial](http://youtu.be/SLeW_hbDjNQ)
 
 ## Specs
-I provided it with 4 different algorithms that should fit the "cooling-needs" of everyone.
+I provided Keep-Cool with 4 different algorithms that should fit the "cooling-needs" of everyone.
 The dynamic of the different algorithms is well showed in the following graph.
 ![Keep-Cool Algorithms](https://raw.githubusercontent.com/marcolinuz/keep-cool/master/Algorithms.png)
 
@@ -25,5 +25,7 @@ As you can see:
 
 I hope you will find it useful as I did. :)
 
-##Important
-Keep-Cool only modifies the "Fan Min Speed" parameter, for this reason it will never cause system overheating, because the SMC still has full control over the fans.
+##Important Notes:
+Keep-Cool modulates the fans speed (only) when the temperature of the sensor that is under monitoring falls between the Minimum and Maximum values (by default they are respectively 60°C and 92°C).
+When the temperature out of those limits Keep-Cool sets the Min-Fan-Speed respectively to Apple's default s for Min and Max allowed Speed.   
+Anyway, even if your readings are made using a wrong sensor, Keep-Cool only modifies the "Min. Fan Speed" parameter of the SMC, for this reason it will never harm your system, because the SMC still has full control over the fans.
