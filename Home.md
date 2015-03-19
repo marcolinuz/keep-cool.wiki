@@ -7,7 +7,7 @@ This tool can be fully configured from command line and can also run in simulati
 
 ## Download
 You can download Keep-Cool for Mac from this link:
-[Keep-Cool Latest Version](https://github.com/marcolinuz/keep-cool/archive/master.zip)
+[Keep-Cool Latest Version](http://sourceforge.net/projects/keepcool/files/latest/download?source=navbar)
 
 ## Usage and Install
 In order to see how to use and install the service, take a look at this Video Tutorial:   
