@@ -19,7 +19,7 @@ In order to see how to use and install the service, take a look at this Video Tu
 The source code of this project is hosted on GitHub: [Keep-Cool Source Code](https://github.com/marcolinuz/keep-cool)
 
 ## Specs
-I provided Keep-Cool with 4 different algorithms that should fit the "cooling-needs" of everyone.
+I provided Keep-Cool with 6 different algorithms that should fit the "cooling-needs" of everyone.
 The dynamic of the different algorithms is well showed in the following graph.
 ![Keep-Cool Algorithms](https://raw.githubusercontent.com/marcolinuz/keep-cool/master/Algorithms.png)
 
@@ -28,9 +28,10 @@ As you can see:
 * the **logarithmic** algorithm, also referred as "**C**onservative", quickly increases the fan speed as soon as the temperature goes up. It's also known as "the noisy approach", because it tends to keep the MAC cooler but at the expense of keeping fans running fast and loud for most of the time.
 * the **quadratic** algorithm, also referred as "**Q**iet", tends to keep low the noise because the fan(s) speed is incremented slowly for lower temperatures, but it rises quickly when the computers turns hot. This is the approach that is closer to the normal behaviour of your mac, and for this reason it is also the default algorithm that keep-cool uses.. and it's the choice I make when I want a quiet Machine. :o)
 * the **cubic** algorithm, also referred as "**B**alanced", is a mixture of the Conservative (logarithmic) and Quiet (quadratic) approaches. The speed of the fan(s) increases quickly for lower temperatures, then increases slowly for mid-range temperatures and finally reprises to increase quickly for high temperatures. I will not lie to you, even if this isn't as noisy as the "Conservative" approach, this algorithm tends to make your Mac a little bit noisy for most of the time.. though, it's my choice when I want to keep my MacBook Pro cooler.
-* the **i-cubic** algorithm, also referred as "**I**nverse balanced", is still a mixture of the Conservative (logarithmic) and Quiet (quadratic) approaches, but the speed of the fan(s) increases slowly for lower temperatures, then increases quickly for mid-range temperatures and finally reprises to increase slowly for high temperatures. Actually it's exactly a less noisy variant of the balanced algorithm. This is a new approach, but it seems that for now it will become the default for my MAC. :)
+* the **i-cubic** algorithm, also referred as "**I**nverse balanced", is still a mixture of the Conservative (logarithmic) and Quiet (quadratic) approaches, but the speed of the fan(s) increases slowly for lower temperatures, then increases quickly for mid-range temperatures and finally reprises to increase slowly for high temperatures. Actually it's exactly a less noisy variant of the balanced algorithm. This is a new approach, but it seems quite good. :)
+* the **Wave** algorithm, also referred as "3-Steps **W**ave", is still a mixed approach, but the speed of the fan(s) increases slowly for lower temperatures, then increases quickly for low mid-range temperatures, then increases quickly for high mid-range temperatures and finally reprises to increase slowly for high temperatures. This is a mathematical experiment that seems to have a nice behavior. It's a "smooth 3-steps" approach with quiet and conservative properties.. most likely is going to become the default choice for my Mac. :)
 
-I hope you will find it useful as I did. :)
+I hope you will find this tool as useful as I did.
 
 ##Important Notes:
 Keep-Cool modulates the fans speed (only) when the temperature of the sensor that is under monitoring falls between the Minimum and Maximum values (by default they are respectively 60°C and 92°C).   
