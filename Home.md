@@ -15,8 +15,7 @@ Download keep-cool, open a terminal window, enter the keep-cool-master directory
 ## Usage and Install
 In order to see how to use and install the service, take a look at this Video Tutorial:   
 
-[![Keep-Cool Video Tutorial](http://img.youtube.com/vi/SLeW_hbDjNQ/0.jpg)](http://www.youtube.com/watch?v=SLeW_hbDjNQ)
-
+[![Keep-Cool Video Tutorial](http://img.youtube.com/vi/Z2zC_-F4btA/0.jpg)](http://www.youtube.com/watch?v=Z2zC_-F4btA)
 
 ## Source Code
 The source code of this project is hosted on GitHub: [Keep-Cool Source Code](https://github.com/marcolinuz/keep-cool)
